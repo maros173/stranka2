@@ -1,0 +1,211 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #245b83;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.uvod {
+    background-color: #d9ecf7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.uvod h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.uvod p {
+    margin-bottom: 25px;
+}
+
+.tlacidlo {
+    display: inline-block;
+    background-color: #245b83;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.obsah {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.jedalny-listok {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.jedalny-listok h2 {
+    margin-bottom: 20px;
+}
+
+.tabulka-obal {
+    max-width: 900px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #cccccc;
+}
+
+.jedalny-listok table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.jedalny-listok caption {
+    padding: 16px;
+    color: #555;
+}
+
+.jedalny-listok th,
+.jedalny-listok td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #d9e2e8;
+}
+
+.jedalny-listok thead {
+    background-color: #245b83;
+    color: white;
+}
+
+.jedalny-listok tbody th {
+    color: #245b83;
+}
+
+.jedalny-listok tbody tr:last-child th,
+.jedalny-listok tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.jedalny-listok tbody tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+.obsah h2 {
+    margin-bottom: 20px;
+}
+
+.obrazky, .galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.obrazky img, .galeria img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.formular {
+    background-color: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #cccccc;
+}
+
+.formular h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: #245b83;
+    color: white;
+    border: none;
+    padding: 14px;
+    margin-top: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #163d5c;
+}
+
+footer {
+    background-color: #245b83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .uvod h2 {
+        font-size: 26px;
+    }
+}
